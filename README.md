@@ -15,4 +15,16 @@
 
 1. Develop a simple MVP that can search for keywords in audio files.
 2. Support multiple audio files at the same time.
+    - Output will be a folder containing...
+        - a file listing the names of the audio files that contain the keywords, along with the timestamps of where the keywords were found in each audio file.
+        - a file for each audio file, named after the audio file, containing its transcription.
 3. Implement audio file extraction from `.zip` files.
+
+## Decisions
+
+### Develop a simple MVP that can search for keywords in audio files.
+
+- I will use the `faster-whisper` library for speech recognition. I installed it in a separate virtual environment.
+- I created a `/target/` folder to store the audio files. I added it to de `.gitignore` file to avoid committing large files to the repository and to prevent unintentionally leaking private audio files.
+- For now, I will work with the `small` model of `faster-whisper`.
+- 
